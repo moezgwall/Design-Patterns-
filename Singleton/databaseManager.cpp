@@ -5,12 +5,16 @@
 #include <thread>
 #include <memory>
 
-// i tired to use smart pointer for example 
-// std:shared_ptr<DBmanager> instead 
+// in case of using  smart pointer 
+// for example std:shared_ptr<DBmanager> instance; 
+// instead using : DBmanager* instance;
 // but it cause problems
-// like std::make_shared cannot access the DBmanger private
-// constructor
-// i didn't find any solution for this 
+// std::make_shared() cannot access the DBmanger private
+// constructo ,i didn't find any solution for this
+// so ill avoid using smart pointers.
+
+// author : gWall
+// date : 10/25/2025
 
 
 class DBmanager{
